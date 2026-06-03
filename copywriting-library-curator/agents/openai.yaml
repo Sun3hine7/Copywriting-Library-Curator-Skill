@@ -1,0 +1,5 @@
+interface:
+  display_name: "文案语库生成与筛选"
+  short_description: "为文艺短句产品生成并筛选高质量语句库"
+  default_prompt: "为这个产品生成一批不说教、不鸡汤、适合标签维度的短句语库。"
+
